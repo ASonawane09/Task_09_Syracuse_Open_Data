@@ -1,0 +1,18 @@
+You are helping write a civic data report for the City of Syracuse.
+
+Task:
+Given the aggregated tables below (counts by month, violation types, and neighborhoods),
+write a concise summary of key patterns:
+- Top trends over time
+- Top violation categories
+- Neighborhoods with the highest counts (avoid blaming language)
+- 2-3 possible explanations (clearly label as hypotheses)
+- 3 low-risk recommendations for the city/community to explore
+
+Constraints:
+- Do not invent numbers not present in the tables.
+- Use neutral, non-stigmatizing language.
+- If uncertainty is high, say so.
+
+Tables:
+{{PASTE_TABLES_HERE}}

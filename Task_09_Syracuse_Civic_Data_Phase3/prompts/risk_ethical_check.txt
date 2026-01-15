@@ -1,0 +1,17 @@
+You are assisting with an ethical/legal review section for a civic data report.
+
+Given the project context and limitations below, provide:
+1) Privacy risks and mitigation steps
+2) Bias/fairness risks and how to test them
+3) Risks of misinterpretation and communication safeguards
+4) A tiered recommendation framework: low-risk, medium-risk, high-risk actions
+
+Project context:
+{{PASTE_CONTEXT_HERE}}
+
+Limitations:
+{{PASTE_LIMITATIONS_HERE}}
+
+Constraints:
+- Do not provide legal advice; provide risk considerations and best practices.
+- Avoid stigmatizing neighborhoods or groups.
